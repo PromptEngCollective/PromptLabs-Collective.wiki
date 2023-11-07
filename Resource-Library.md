@@ -1,5 +1,3 @@
-# Resource Library
-
 Welcome to the PromptLabs Collective Resource Library! This is a curated collection of resources to support your journey in prompt engineering and generative AI. Whether you are just starting or looking to expand your expertise, you'll find a wealth of information here.
 
 ## Introductory Resources
