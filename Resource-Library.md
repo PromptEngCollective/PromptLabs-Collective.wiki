@@ -11,8 +11,10 @@ For those new to prompt engineering, these resources provide a solid starting po
 ## Tools & Resources
 A selection of essential tools that will help you in developing, testing, and refining prompts.
 
-- [**AI Tools & Resources**](https://pecollective.com/ai-tools-resources/): AI tools and resources curated by our community
+- [**AI Tools & Resources**](https://pecollective.com/ai-tools-resources/): AI tools and resources curated by our community.
 
 ## Community Contributions
 Discover resources recommended or developed by our own community members. If you have something to contribute, please reach out!
+
+- [[**Weekly Newsletter**](https://pecollective.com/category/newsletter/)]: Weekly newsletter summarizing community projects, contributions, and generative AI news.
 
