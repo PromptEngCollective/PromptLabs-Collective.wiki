@@ -14,5 +14,5 @@ A selection of essential tools that will help you in developing, testing, and re
 ## Community Contributions
 Discover resources recommended or developed by our own community members. If you have something to contribute, please reach out!
 
-- [[**Weekly Newsletter**](https://pecollective.com/category/newsletter/)]: Weekly newsletter summarizing community projects, contributions, and generative AI news.
+- [**Weekly Newsletter**](https://pecollective.com/category/newsletter/): Weekly newsletter summarizing community projects, contributions, and generative AI news.
 
